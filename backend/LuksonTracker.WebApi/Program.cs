@@ -1,14 +1,6 @@
-using System.Text;
 using System.Text.Json.Serialization;
 using LuksonTracker.Infrastructure.Data;
-using LuksonTracker.Infrastructure.Repositories;
-using LuksonTracker.Infrastructure.Repositories.Interfaces;
-using LuksonTracker.Services;
-using LuksonTracker.Services.Interfaces;
-using LuksonTracker.WebApi.Endpoints;
-using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.IdentityModel.Tokens;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -29,7 +21,7 @@ builder.Services.AddAuthorization();
 
 builder.Services.AddCors(options =>
     options.AddPolicy("FrontendDev", policy =>
-        policy.WithOrigins("http://localhost:5173").AllowAnyMethod().AllowAnyHeader()));
+        policy.WithOrigins("http://localhost:5173", "https://tracker.lukson.site").AllowAnyMethod().AllowAnyHeader()));
 
 var app = builder.Build();
 
