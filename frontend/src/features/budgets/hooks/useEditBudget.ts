@@ -23,7 +23,7 @@ export function useEditBudget(budget: BudgetResponse | undefined, onSuccess?: ()
       form.reset({
         name: budget.name,
         amount: budget.amount,
-        currency: budget.currency as 'ARS' | 'USD',
+        currency: budget.currency,
       })
     }
   }, [budget?.id])
