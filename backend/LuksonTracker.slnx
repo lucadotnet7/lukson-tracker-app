@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LuksonTracker.Infrastructure/LuksonTracker.Infrastructure.csproj" />
+  <Project Path="LuksonTracker.Model/LuksonTracker.Model.csproj" />
+  <Project Path="LuksonTracker.Services/LuksonTracker.Services.csproj" />
+  <Project Path="LuksonTracker.WebApi/LuksonTracker.WebApi.csproj" />
+</Solution>
